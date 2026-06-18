@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mplconfig/
+
+# Generated outputs
+figures/
+*.npz
+*.png
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+# numba  # optional: JIT acceleration of the forward-solver Jacobian; not required

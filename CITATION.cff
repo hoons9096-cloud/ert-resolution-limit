@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "A Cramer-Rao resolution limit for structural-parameter estimation in electrical resistivity tomography (reproducibility code)"
+abstract: >-
+  Reproducibility code for the GJI submission deriving a Cramer-Rao
+  resolution limit for structural-parameter (dip) estimation in 2.5-D
+  electrical resistivity tomography, and showing that realised accuracy
+  is model-error-dominated rather than noise-limited.
+authors:
+  - family-names: Choi
+    given-names: Junghoon
+    affiliation: "GEOINNOVATION Co., Ltd."
+year: 2026
+license: MIT
+notes: "Code for the GJI submission."
